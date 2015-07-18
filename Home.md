@@ -1,2 +1,2 @@
 ### USC Plugin
-History
+[History](https://github.com/AALLHackathon2015/USCplugin/wiki/USCplugin-History)
