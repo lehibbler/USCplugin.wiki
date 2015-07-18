@@ -12,6 +12,6 @@ Sean and Elliot worked on creating a Javascript command that would pull the case
 
 That information would be sent to another server where Artie's python code would compare the dates, checking to see if the law was amended since the date of case decision.  
 
-If the law had indeed been amended, the Javascript command would generate a colored link...with the location of the amended code at the GPO's Federal Digital System, FDsys.
+If the law had indeed been amended, the Javascript command would generate a colored link...with the location of the amended code in the GPO's Federal Digital System, FDsys.
 
 
