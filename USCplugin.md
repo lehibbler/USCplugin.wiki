@@ -10,9 +10,8 @@ Karen surveyed the Google Scholar Supreme Court and Federal Court decisions. She
 
 Sean and Elliot worked on creating a Javascript command that would pull the case decision date and all the U.S. Code dates referenced in the opinion. 
 
-That information would be sent to another server where Artie's python code would compare the dates, checking to see if the code was amended since the date of case decision.  If there was an amendment, a link would be generated of where that amendment was located at uscode.house.gov . 
+That information would be sent to another server where Artie's python code would compare the dates, checking to see if the law was amended since the date of case decision.  
 
-
-If the code had indeed been amended, the Javascript command would generate colored link...with the location of the amended code at uscode.house.gov .
+If the law had indeed been amended, the Javascript command would generate a colored link...with the location of the amended code at uscode.house.gov.
 
 
