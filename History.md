@@ -4,5 +4,7 @@ A [team](https://github.com/AALLHackathon2015/USCplugin/wiki/Team) of law librar
 
 Elliot suggested a problem which he encountered when using Google Scholar. When a user pulls a case and the United State Code is cited, there is no indication if that law has been amended since the date of that case decision.
 
+![Lucidore v. New York State Division of Parole](https://github.com/AALLHackathon2015/USCplugin/blob/master/USC%20example.png)
+
 
 
